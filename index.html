@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <title>My Portfolio</title>
+        <meta
+            name="description"
+            content="Full Stack developer. Notes and projects."
+        />
+
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+            rel="stylesheet"
+            href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;600&family=Playfair+Display:wght@700;900&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&family=UnifrakturCook:wght@700&display=swap"
+        />
+        <link rel="stylesheet" href="css/style.css" />
+
+        <script type="module" src="js/main.js"></script>
+    </head>
+    <body>
+        <div class="paper">
+            <header class="masthead">
+                <div class="topbar">
+                    <span>Full Stack Developer</span>
+                    <span id="today"></span>
+                    <span>Vol. 1 &middot; Est. 2026</span>
+                </div>
+                <a class="site-name" href="/">Ali Temraz</a>
+                <p class="tagline">
+                    Notes, projects and lessons from learning to build for the
+                    web
+                </p>
+                <nav>
+                    <a href="#writing">Blog</a>
+                    <a href="#projects">Projects</a>
+                    <a href="#education">Education</a>
+                    <a href="https://github.com/alitemraz">GitHub</a>
+                    <a href="mailto:alitemraz22@gmail.com">Email</a>
+                </nav>
+            </header>
+
+            <main class="page">
+                <!-- Center column: lead story -->
+                <section class="col lead">
+                    <p class="label">Introduction</p>
+                    <h1>
+                        A Developer Learns to Build the Web, One Project at a
+                        Time
+                    </h1>
+                    <p class="byline">By Ali</p>
+                    <p class="dropcap">
+                        I'm a fullstack developer, and looking for my next
+                        opportunity. AI has reshaped this industry fast, and I
+                        was one of the people caught in the shift. So I'm using
+                        the time to keep learning and building.
+                    </p>
+                    <p>
+                        This site is where I keep it all: short notes, small
+                        projects, and the mistakes that taught me the most.
+                        Trying to keep it minimal and simple!
+                    </p>
+                </section>
+
+                <!-- Left column -->
+                <aside class="col left">
+                    <div class="block" id="education">
+                        <h2>Education</h2>
+                        <p><strong>B.S. in Computer Science</strong></p>
+                        <p>Lebanese International University</p>
+                        <p class="meta">2022 &ndash; 2026</p>
+                        <p class="meta">GPA 3.93 / 4.00</p>
+                    </div>
+
+                    <div class="block" id="learning">
+                        <h2>Currently Learning</h2>
+                        <ul>
+                            <li>C# and ASP.NET Core</li>
+                            <li>Entity Framework Core</li>
+                            <li>SQL Server</li>
+                            <li>Building and deploying web APIs</li>
+                        </ul>
+                    </div>
+                </aside>
+
+                <!-- Right column -->
+                <aside class="col right">
+                    <div class="block" id="projects">
+                        <h2>Projects</h2>
+                        <ul>
+                            <li>
+                                <a
+                                    href="https://github.com/alitemraz/learniverse_hub"
+                                    >learniverse_hub</a
+                                ><br /><span class="meta"
+                                    >A full-featured Learning Management System
+                                    (LMS) built with Next.js</span
+                                >
+                            </li>
+                            <li>
+                                <a
+                                    href="https://github.com/alitemraz/QanaVotes-App"
+                                    >QanaVotes-App</a
+                                ><br /><span class="meta"
+                                    >Flutter mobile app for QanaVotes, an
+                                    anonymous local elections voting app.</span
+                                >
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="block" id="contact">
+                        <h2>Contact</h2>
+                        <ul>
+                            <li>
+                                <a href="mailto:alitemraz22@gmail.com">EMail</a>
+                            </li>
+                            <li>
+                                <a href="https://github.com/alitemraz"
+                                    >GitHub</a
+                                >
+                            </li>
+                        </ul>
+                    </div>
+                </aside>
+            </main>
+
+            <section class="more" id="writing">
+                <h2>Writing</h2>
+                <ul class="post-grid" id="post-list">
+                    <li class="muted">Coming soon.</li>
+                </ul>
+            </section>
+
+            <footer>
+                <p>
+                    &copy; <span id="year"></span> Ali Temraz &middot; All
+                    rights reserved
+                </p>
+            </footer>
+        </div>
+    </body>
+</html>
